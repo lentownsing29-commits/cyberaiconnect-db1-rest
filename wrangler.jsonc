@@ -1,0 +1,27 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "cyberaiconnect-db1-rest",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-03-03",
+    "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "cyberaiconnect_db1",
+          "database_id": "3775c8c3-7abc-41bc-ac90-058446ca3ac3"
+        }
+    ],
+    "secrets_store_secrets": [
+        {
+            "store_id": "2c747dd496c94f979eca4b2b646d5c93",
+            "binding": "SECRET",
+            "secret_name": "62f33e86-0296-4174-8c58-6b76b1d1402b"
+        }
+    ],
+	"observability": {
+		"enabled": true
+	}
+}
